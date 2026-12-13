@@ -28,3 +28,6 @@ desktop.ini
 
 # Logs and local output
 *.log
+
+# Local tooling context
+repoweaver_context.json

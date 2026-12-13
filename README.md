@@ -27,6 +27,18 @@ All dependencies use permissive licenses approved for internal commercial use an
 
 ## Installation and Usage
 
+### Quick Start on Windows (Batch Scripts)
+
+After cloning or downloading the repository, you can use the included `.bat` scripts directly by double-clicking them:
+
+- `install_venv.bat`: Creates a local `.venv` virtual environment and installs required packages inside it (recommended).
+- `install_global.bat`: Installs required packages directly into your system Python installation.
+- `run_app.bat`: Starts the application (automatically uses `.venv` when present, otherwise falls back to system Python).
+
+Each batch script waits for user confirmation before closing the terminal window (both after successful execution and on errors) so you can review all console output.
+
+### Manual Setup (Windows / macOS / Linux)
+
 1. Clone the repository:
    ```bash
    git clone https://github.com/Vincenque/image-to-pdf-converter.git
@@ -59,9 +71,12 @@ image-to-pdf-converter/
 ├── .gitattributes
 ├── .gitignore
 ├── image_to_pdf.py
+├── install_global.bat
+├── install_venv.bat
 ├── LICENSE
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── run_app.bat
 ```
 
 ## Credits
